@@ -1,6 +1,6 @@
 ## Timetabling por algoritmo genético - Horários de Aula da Escola de Engenharia Elétrica, Mecânica e Computação -EMC
 
-* Introdução
+* [Introdução](/Introdução/)
 * Definição do problema
 * O Algoritmo Genético
 * O gene
@@ -16,6 +16,17 @@
 
 ***
 ### Introdução
+
+O Problema de Geração de Horários Escolares, conhecido na literatura como
+Timetabling Problem, trata da definição dos horários para todas as aulas de uma escola,
+considerando um conjunto limitado de horários e satisfazendo um conjunto restrições. A
+solução manual do problema além de ser trabalhosa e lenta, pode ocasionar soluções de
+qualidade muito ruim. Mesmo encontrar um quadro viável de horários é um problema NPDifícil,
+dificultando o uso de técnicas exatas para instâncias de ordem mais elevada.
+O problema de timetabling
+([O PROBLEMA DE GERAÇÃO DE HORÁRIOS: UM FOCO NA ELIMINAÇÃO
+DE JANELAS E AULAS ISOLADAS](http://repositorio.ufla.br/bitstream/1/5521/1/MONOGRAFIA_O_problema_de_gera%C3%A7%C3%A3o_de_hor%C3%A1rios_um_foco_na_elimina%C3%A7%C3%A3o_de_janelas_e_aulas_isoladas.pdf))
+
 ***
 ### Definição do problema
 ***
