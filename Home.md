@@ -26,8 +26,8 @@ solução manual do problema além de ser trabalhosa e lenta, pode ocasionar sol
 qualidade muito ruim. Mesmo encontrar um quadro viável de horários é um problema NPDifícil,
 dificultando o uso de técnicas exatas para instâncias de ordem mais elevada.
 O problema de timetabling
-([O PROBLEMA DE GERAÇÃO DE HORÁRIOS: UM FOCO NA ELIMINAÇÃO
-DE JANELAS E AULAS ISOLADAS](http://repositorio.ufla.br/bitstream/1/5521/1/MONOGRAFIA_O_problema_de_gera%C3%A7%C3%A3o_de_hor%C3%A1rios_um_foco_na_elimina%C3%A7%C3%A3o_de_janelas_e_aulas_isoladas.pdf))
+[[O PROBLEMA DE GERAÇÃO DE HORÁRIOS: UM FOCO NA ELIMINAÇÃO
+DE JANELAS E AULAS ISOLADAS](http://repositorio.ufla.br/bitstream/1/5521/1/MONOGRAFIA_O_problema_de_gera%C3%A7%C3%A3o_de_hor%C3%A1rios_um_foco_na_elimina%C3%A7%C3%A3o_de_janelas_e_aulas_isoladas.pdf)]
 
 
 Definição do problema
