@@ -38,11 +38,12 @@ O Algoritmo Genético
 
 O gene
 -----------
-
 O cromossomo
 -----------
+<img src="https://github.com/ronaldogomes/Genetic-Algorithm-Timetabling/blob/master/cromossomo.png" width="500px"> 
 O Crossover
 -----------
+
 A Mutação
 ----------
 A População Inicial
