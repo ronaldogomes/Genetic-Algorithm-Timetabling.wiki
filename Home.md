@@ -17,7 +17,7 @@
 
 
 ##Introdução
----------
+
 
 O Problema de Geração de Horários Escolares, conhecido na literatura como
 Timetabling Problem, trata da definição dos horários para todas as aulas de uma escola,
@@ -31,34 +31,34 @@ DE JANELAS E AULAS ISOLADAS](http://repositorio.ufla.br/bitstream/1/5521/1/MONOG
 
 
 ##Definição do problema
--------------
+
 
 ##O Algoritmo Genético
-------------
+
 
 ##O gene
------------
+
 O cromossomo
------------
+
 <img src="https://github.com/ronaldogomes/Genetic-Algorithm-Timetabling/blob/master/wiki-img/cromossomo.png" width="500px"> 
 O Crossover
------------
+
 
 ##A Mutação
-----------
+
 ##A População Inicial
----------
+
 
 ##Hard constraints
--------
+
 
 ##Soft constraints
------------
+
 
 ##Implementação
--------
+
 
 ##Vantagens e desvantagens da abordagem orientada a objeto
-------------
+
 ##Resultados
-----------
+
