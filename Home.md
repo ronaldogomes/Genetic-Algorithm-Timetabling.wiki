@@ -1,7 +1,7 @@
 ## Timetabling por algoritmo genético - Horários de Aula da Escola de Engenharia Elétrica, Mecânica e Computação -EMC
 
 
-* [Introdução](#introducao)
+* [Introdução](#introdução)
 * [Definição do problema](#definicao-do-problema)
 * [O Algoritmo Genético](#o-algoritmo-genetico)
 * [O gene](#o-gene)
