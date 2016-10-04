@@ -40,7 +40,7 @@ DE JANELAS E AULAS ISOLADAS](http://repositorio.ufla.br/bitstream/1/5521/1/MONOG
 -----------
 O cromossomo
 -----------
-<img src="https://github.com/ronaldogomes/Genetic-Algorithm-Timetabling/blob/master/cromossomo.png" width="500px"> 
+<img src="https://github.com/ronaldogomes/Genetic-Algorithm-Timetabling/blob/master/wiki-img/cromossomo.png" width="500px"> 
 O Crossover
 -----------
 
