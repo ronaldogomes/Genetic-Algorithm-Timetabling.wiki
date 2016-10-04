@@ -1,22 +1,22 @@
 ## Timetabling por algoritmo genético - Horários de Aula da Escola de Engenharia Elétrica, Mecânica e Computação -EMC
 
 
-* Introdução
-* Definição do problema
-* O Algoritmo Genético
-* O gene
-* O cromossomo
-* O Crossover
-* A Mutação
-* A População Inicial
-* Hard constraints
-* Soft constraints
-* Implementação
-* Vantagens e desvantagens da abordagem orientada a objeto
-* Resultados
+* [Introdução](#introducao)
+* [Definição do problema](#definicao-do-problema)
+* [O Algoritmo Genético](#o-Algoritmo-Genetico)
+* [O gene](#o-gene)
+* [O cromossomo](#o-cromossomo)
+* [O Crossover](#o-Crossover)
+* [A Mutação](#a-Mutacao)
+* [A População Inicial](#a-Populacao-Inicial)
+* [Hard constraints](#hard-constraints)
+* [Soft constraints](#soft-constraints)
+* [Implementação](#implementacao)
+* [Vantagens e desvantagens da abordagem orientada a objeto](#vantagens-e-desvantagens-da-abordagem-orientada-a-objeto)
+* [Resultados](#Resultados)
 
 
-Introdução
+##Introdução
 ---------
 
 O Problema de Geração de Horários Escolares, conhecido na literatura como
@@ -30,13 +30,13 @@ O problema de timetabling
 DE JANELAS E AULAS ISOLADAS](http://repositorio.ufla.br/bitstream/1/5521/1/MONOGRAFIA_O_problema_de_gera%C3%A7%C3%A3o_de_hor%C3%A1rios_um_foco_na_elimina%C3%A7%C3%A3o_de_janelas_e_aulas_isoladas.pdf)]
 
 
-Definição do problema
+##Definição do problema
 -------------
 
-O Algoritmo Genético
+##O Algoritmo Genético
 ------------
 
-O gene
+##O gene
 -----------
 O cromossomo
 -----------
@@ -44,21 +44,21 @@ O cromossomo
 O Crossover
 -----------
 
-A Mutação
+##A Mutação
 ----------
-A População Inicial
+##A População Inicial
 ---------
 
-Hard constraints
+##Hard constraints
 -------
 
-Soft constraints
+##Soft constraints
 -----------
 
-Implementação
+##Implementação
 -------
 
-Vantagens e desvantagens da abordagem orientada a objeto
+##Vantagens e desvantagens da abordagem orientada a objeto
 ------------
-Resultados
+##Resultados
 ----------
