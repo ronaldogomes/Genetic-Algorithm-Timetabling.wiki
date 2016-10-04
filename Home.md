@@ -3,17 +3,17 @@
 
 * [Introdução](#introdução)
 * [Definição do problema](#definição-do-problema)
-* [O Algoritmo Genético](#o-Algoritmo-Genético)
-* [O gene](#Oogene)
+* [O Algoritmo Genético](#o-algoritmo-genético)
+* [O gene](#o-gene)
 * [O cromossomo](#o-cromossomo)
-* [O Crossover](#o-Crossover)
-* [A Mutação](#a-Mutacao)
-* [A População Inicial](#a-Populacao-Inicial)
+* [O Crossover](#o-crossover)
+* [A Mutação](#a-mutacao)
+* [A População Inicial](#a-populacao-inicial)
 * [Hard constraints](#hard-constraints)
 * [Soft constraints](#soft-constraints)
 * [Implementação](#implementacao)
 * [Vantagens e desvantagens da abordagem orientada a objeto](#vantagens-e-desvantagens-da-abordagem-orientada-a-objeto)
-* [Resultados](#Resultados)
+* [Resultados](#resultados)
 
 
 ##Introdução
