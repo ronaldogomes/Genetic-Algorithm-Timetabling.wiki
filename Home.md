@@ -2,9 +2,9 @@
 
 
 * [Introdução](#introdução)
-* [Definição do problema](#definicao-do-problema)
-* [O Algoritmo Genético](#o-algoritmo-genetico)
-* [O gene](#o-gene)
+* [Definição do problema](#definição-do-problema)
+* [O Algoritmo Genético](#o-Algoritmo-Genético)
+* [O gene](#Oogene)
 * [O cromossomo](#o-cromossomo)
 * [O Crossover](#o-Crossover)
 * [A Mutação](#a-Mutacao)
