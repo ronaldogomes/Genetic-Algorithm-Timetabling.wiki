@@ -3,7 +3,7 @@
 
 * [Introdução](#introducao)
 * [Definição do problema](#definicao-do-problema)
-* [O Algoritmo Genético](#o-Algoritmo-Genetico)
+* [O Algoritmo Genético](#o-algoritmo-genetico)
 * [O gene](#o-gene)
 * [O cromossomo](#o-cromossomo)
 * [O Crossover](#o-Crossover)
