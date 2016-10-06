@@ -57,6 +57,9 @@ DE JANELAS E AULAS ISOLADAS](http://repositorio.ufla.br/bitstream/1/5521/1/MONOG
 
 ##Implementação
 
+TimeSlot = (DiaSemana-1)*24+1
+
+
 
 ##Vantagens e desvantagens da abordagem orientada a objeto
 
