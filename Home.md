@@ -50,6 +50,7 @@ DE JANELAS E AULAS ISOLADAS](http://repositorio.ufla.br/bitstream/1/5521/1/MONOG
 
 
 ##Hard constraints
+* Um professor não pode ministrar duas disciplinas simultaneamente
 
 
 ##Soft constraints
