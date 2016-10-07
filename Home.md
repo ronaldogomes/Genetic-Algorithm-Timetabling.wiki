@@ -50,8 +50,10 @@ DE JANELAS E AULAS ISOLADAS](http://repositorio.ufla.br/bitstream/1/5521/1/MONOG
 
 
 ##Hard constraints
-* Um professor não pode ministrar duas disciplinas simultaneamente
-
+* Um professor não pode ministrar duas ou mais disciplinas simultaneamente
+* Um Estudante não pode se matricular duas ou mais disciplinas simultaneamente
+* Os horários devem se restringir entre às 7h e 22h de segunda a sexa e sábado das 7h às 12h 
+* Uma sala não deve ter duas ou mais disciplinas ministradas simultaneamente
 
 ##Soft constraints
 
