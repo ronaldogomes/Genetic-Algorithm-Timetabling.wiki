@@ -44,6 +44,7 @@ A HashTable tem como chave de acesso o código do timeslot e como valor um ArryL
 ##A Mutação
 
 ##A População Inicial
+A população inicial é gerada aleatoriamente sem preocupações quanto a susceptibilidade dos indivíduos, ao passar por pela função de avaliação o cromossomo é marcado como válido ou invalido. Dessa forma poderá ocorrer da geração da população inicial tomar muito tempo de execução. 
 
 
 ##Hard constraints
