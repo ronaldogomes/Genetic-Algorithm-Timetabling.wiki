@@ -43,8 +43,9 @@ DE JANELAS E AULAS ISOLADAS](http://repositorio.ufla.br/bitstream/1/5521/1/MONOG
 <img src="https://github.com/ronaldogomes/Genetic-Algorithm-Timetabling/blob/master/wiki-img/cromossomo.png" width="500px"> 
 
 ####Descrição
-<p> O cromossomo é uma tabela de horário completa envolvendo os cursos de Engenharia de Computação, Engenharia Mecânica e Engenharia Elétrica. Foi usado um HashTable afim de reduzir uso de memória e dar melhor organização ao individuo.</p>
-<p> A HashTable tem como chave de acesso o código do timeslot e como valor um ArryList de gene.</p> 
+    O cromossomo é uma tabela de horário completa envolvendo os cursos de Engenharia de Computação, Engenharia Mecânica e Engenharia Elétrica. Foi usado um HashTable afim de reduzir uso de memória e dar melhor organização ao individuo.
+
+    A HashTable tem como chave de acesso o código do timeslot e como valor um ArryList de gene.
 ##O Crossover
 
 
