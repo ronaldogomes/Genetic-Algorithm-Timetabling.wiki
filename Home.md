@@ -54,6 +54,7 @@ A população inicial é gerada aleatoriamente sem preocupações quanto a susce
 * Uma sala não deve ter duas ou mais disciplinas ministradas simultaneamente
 * Uma disciplina está ligada à um período
 * O tamanho da sala limita a quantidade de alunos 
+<img src= "https://github.com/ronaldogomes/Genetic-Algorithm-Timetabling/blob/master/wiki-img/HardsConstraints.png"> 
 
 ##Soft constraints
 
