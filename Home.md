@@ -14,6 +14,7 @@
 * [Implementação](#implementacao)
 * [Vantagens e desvantagens da abordagem orientada a objeto](#vantagens-e-desvantagens-da-abordagem-orientada-a-objeto)
 * [Resultados](#resultados)
+* [Bibliografia](#bibliografia)
 
 
 ##Introdução
@@ -76,4 +77,4 @@ TimeSlot = (DiaSemana-1)*24+1
 ##Vantagens e desvantagens da abordagem orientada a objeto
 
 ##Resultados
-
+##Bibliografia
