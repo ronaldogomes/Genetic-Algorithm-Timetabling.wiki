@@ -59,6 +59,7 @@ A população inicial é gerada aleatoriamente sem preocupações quanto a susce
 * As disciplinas do mesmo período não devem se chocar ( ter o mesmo timeslot).
 * A oferta da disciplina deve obedecer ao turno do curso de origem.
 <img src= "https://github.com/ronaldogomes/Genetic-Algorithm-Timetabling/blob/master/wiki-img/HardsConstraints.png"> 
+
 ####Determinadas
 * Horários que as disciplinas devem ocorrer 
 * Horários indisponíveis dos professores
