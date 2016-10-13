@@ -48,6 +48,7 @@ A população inicial é gerada aleatoriamente sem preocupações quanto a susce
 
 
 ##Hard constraints
+####Físicas 
 * Um professor não pode ministrar duas ou mais disciplinas simultaneamente.
 * Um Estudante não pode se matricular em duas ou mais disciplinas simultaneamente.
 * Os horários devem se restringir entre às 7h e 22h de segunda a sexta e sábado das 7h às 12h[**feito**].
@@ -58,6 +59,9 @@ A população inicial é gerada aleatoriamente sem preocupações quanto a susce
 * As disciplinas do mesmo período não devem se chocar ( ter o mesmo timeslot).
 * A oferta da disciplina deve obedecer ao turno do curso de origem.
 <img src= "https://github.com/ronaldogomes/Genetic-Algorithm-Timetabling/blob/master/wiki-img/HardsConstraints.png"> 
+####Determinadas
+* Horários que as disciplinas devem ocorrer 
+* Horários indisponíveis dos professores
 
 ##Soft constraints
 
