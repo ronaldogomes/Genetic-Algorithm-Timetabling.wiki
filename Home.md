@@ -49,9 +49,11 @@ A população inicial é gerada aleatoriamente sem preocupações quanto a susce
 
 ##Hard constraints
 * Um professor não pode ministrar duas ou mais disciplinas simultaneamente
-* Um Estudante não pode se matricular duas ou mais disciplinas simultaneamente
-* Os horários devem se restringir entre às 7h e 22h de segunda a sexa e sábado das 7h às 12h 
+* Um Estudante não pode se matricular em duas ou mais disciplinas simultaneamente
+* Os horários devem se restringir entre às 7h e 22h de segunda a sexta e sábado das 7h às 12h[**feito**].
 * Uma sala não deve ter duas ou mais disciplinas ministradas simultaneamente
+* Uma disciplina está ligada à um período
+* O tamanho da sala limita a quantidade de alunos 
 
 ##Soft constraints
 
