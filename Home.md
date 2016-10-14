@@ -59,6 +59,7 @@ A população inicial é gerada aleatoriamente sem preocupações quanto a susce
 * Todas as disciplinas devem conter carga horária completa. 
 * As disciplinas do mesmo período não devem se chocar ( ter o mesmo timeslot).
 * A oferta da disciplina deve obedecer ao turno do curso de origem.
+* Disciplinas com pré-requisito
 <img src= "https://github.com/ronaldogomes/Genetic-Algorithm-Timetabling/blob/master/wiki-img/HardsConstraints.png"> 
 
 ####Determinadas
@@ -66,7 +67,7 @@ A população inicial é gerada aleatoriamente sem preocupações quanto a susce
 * Horários indisponíveis dos professores
 
 ##Soft constraints
-* 
+* Buracos nos horários do professor
 
 ##Implementação
 
