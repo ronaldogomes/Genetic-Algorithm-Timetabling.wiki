@@ -66,7 +66,7 @@ A população inicial é gerada aleatoriamente sem preocupações quanto a susce
 * Horários indisponíveis dos professores
 
 ##Soft constraints
-
+* 
 
 ##Implementação
 
@@ -75,6 +75,18 @@ TimeSlot = (DiaSemana-1)*24+1
 
 
 ##Vantagens e desvantagens da abordagem orientada a objeto
+####Vantagens:
+* Maior facilidade para reutilização de código e por consequência do projeto
+* Possibilidade de se trabalhar em um nível maior de abstração
+* Utilização de um único padrão conceitual durante todo o processo de desenvolvimento
+* Possibilidade de se construir sistemas muito mais complexos, pela incorporação de funções prontas
+* Menor custo para desenvolvimento e manutenção de sistemas
+
+####Desvantagens:
+* Complexidade no aprendizado para desenvolvedores de linguagens estruturadas
+* Maior esforço na modelagem do sistema
+* Funcionalidades limitadas por interface
+* Dependência de funcionalidades já implementadas em superclasses no caso da herança, implementações espalhadas em classes diferentes
 
 ##Resultados
 ##Bibliografia
