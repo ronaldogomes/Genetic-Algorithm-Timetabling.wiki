@@ -54,7 +54,7 @@ A população inicial é gerada aleatoriamente sem preocupações quanto a susce
 * (_v_) Um Estudante não pode se matricular em duas ou mais disciplinas simultaneamente.
 * (_v_) Os horários devem se restringir entre às 7h e 22h de segunda a sexta e sábado das 7h às 12h.
 * (_v_) Uma sala não deve ter duas ou mais disciplinas ministradas simultaneamente.
-* ( ) Uma disciplina está ligada à um período.
+* (_v_) Uma disciplina está ligada à um período.
 * (_v_) O tamanho da sala limita a quantidade de alunos. 
 * ( ) Todas as disciplinas devem conter carga horária completa. 
 * (_v_) As disciplinas do mesmo período não devem se chocar ( ter o mesmo timeslot).
