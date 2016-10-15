@@ -57,7 +57,7 @@ A população inicial é gerada aleatoriamente sem preocupações quanto a susce
 * ( ) Uma disciplina está ligada à um período.
 * (_v_) O tamanho da sala limita a quantidade de alunos. 
 * ( ) Todas as disciplinas devem conter carga horária completa. 
-* ( ) As disciplinas do mesmo período não devem se chocar ( ter o mesmo timeslot).
+* (_v_) As disciplinas do mesmo período não devem se chocar ( ter o mesmo timeslot).
 * ( ) A oferta da disciplina deve obedecer ao turno do curso de origem.
 * ( ) Disciplinas com pré-requisito
 <img src= "https://github.com/ronaldogomes/Genetic-Algorithm-Timetabling/blob/master/wiki-img/HardsConstraints.png"> 
