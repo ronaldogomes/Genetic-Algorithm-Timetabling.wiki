@@ -63,8 +63,8 @@ A população inicial é gerada aleatoriamente sem preocupações quanto a susce
 <img src= "https://github.com/ronaldogomes/Genetic-Algorithm-Timetabling/blob/master/wiki-img/HardsConstraints.png"> 
 
 ####Determinadas
-* Horários que as disciplinas devem ocorrer 
-* Horários indisponíveis dos professores
+* ( ) Horários que as disciplinas devem ocorrer 
+* ( ) Horários indisponíveis dos professores
 
 ##Soft constraints
 * Buracos nos horários do professor
