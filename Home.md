@@ -20,20 +20,23 @@
 ##Introdução
 
 
-O Problema de Geração de Horários Escolares, conhecido na literatura como Timetabling Problem, trata da definição dos horários para todas as aulas de uma escola, considerando um conjunto limitado de horários e satisfazendo um conjunto restrições. A solução manual do problema além de ser trabalhosa e lenta, pode ocasionar soluções de qualidade muito ruim. Mesmo encontrar um quadro viável de horários é um problema NPDifícil, dificultando o uso de técnicas exatas para instâncias de ordem mais elevada. O problema de timetabling [[O PROBLEMA DE GERAÇÃO DE HORÁRIOS: UM FOCO NA ELIMINAÇÃO DE JANELAS E AULAS ISOLADAS]( http://repositorio.ufla.br/bitstream/1/5521/1/MONOGRAFIA_O_problema_de_gera%C3%A7%C3%A3o_de_hor%C3%A1rios_um_foco_na_elimina%C3%A7%C3%A3o_de_janelas_e_aulas_isoladas.pdf)]
+Este trabalho consiste no projeto, implementação e experimentação de algoritmos genéticos, para solução do problema conhecido como _Timetabling Problems_. O que foi selecionado para a nossa turma é conhecido por _University Course Timetabling Problem_ (UCTP), que consiste na elaboração de horários de aulas de uma Universidade que cursos para seus(suas) estudantes.
 
 
 ##Definição do problema
 
+O Problema de Geração de Horários Escolares, conhecido na literatura como Timetabling Problem, trata da definição dos horários para todas as aulas de uma escola, considerando um conjunto limitado de horários e satisfazendo um conjunto de restrições. A solução manual do problema, além de ser trabalhosa e lenta, pode ocasionar soluções de qualidade muito ruim. Mesmo encontrando um quadro viável de horários é um problema NPDifícil, dificultando o uso de técnicas exatas para instâncias de ordem mais elevada. O problema de _Timetabling_: [O PROBLEMA DE GERAÇÃO DE HORÁRIOS: UM FOCO NA ELIMINAÇÃO DE JANELAS E AULAS ISOLADAS]( http://repositorio.ufla.br/bitstream/1/5521/1/MONOGRAFIA_O_problema_de_gera%C3%A7%C3%A3o_de_hor%C3%A1rios_um_foco_na_elimina%C3%A7%C3%A3o_de_janelas_e_aulas_isoladas.pdf)
 
 ##O Algoritmo Genético
 
 
 ##O gene
 
+
 ##O cromossomo
 
 <img src="https://github.com/ronaldogomes/Genetic-Algorithm-Timetabling/blob/master/wiki-img/cromossomo.png" width="500px"> 
+
 
 ####Descrição
 O cromossomo é uma tabela de horário completa envolvendo os cursos de Engenharia de Computação, Engenharia Mecânica e Engenharia Elétrica. Foi usado um HashTable afim de reduzir uso de memória e dar melhor organização ao individuo.
